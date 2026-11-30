@@ -120,6 +120,13 @@ Includes a **clean dataset for analysis** and **ML-ready train, validation, and 
 
 ---
 
+## 🌡️ [FAOSTAT Temperature Change 1961–2023 (Clean & ML/DL-Ready)](https://www.kaggle.com/datasets/bornaetminan/faostat-temperature-change-19612023)
+Cleaned and consolidated version of the FAOSTAT land temperature change dataset, covering 247 areas from 1961 to 2023.  
+Includes **clean data for climate analysis** and **ML/DL-ready forecasting datasets** with chronological train, validation, and test splits, preprocessing, and feature documentation.
+- Approximate number of lines:
+
+---
+
 ## ✅ Key Features Across All Datasets
 - Cleaned & normalized text
 - Duplicate and noise removal
@@ -134,7 +141,7 @@ Includes a **clean dataset for analysis** and **ML-ready train, validation, and 
 * 🌊 Olio Profile: https://olio.my/talent/Borna-Etminan
 * 📘 Blog on Substack: https://substack.com/@bornaetminan
 * ✉️ Kaggle username: https://www.kaggle.com/bornaetminan
-* 👨‍💻 DevDex account: https://devdex.tech/Borna-Etminan/about
+* [![DevDex](https://devdex.tech/badge/Borna-Etminan)](https://devdex.tech/Borna-Etminan)
 
 ---
 
