@@ -2,6 +2,13 @@
 ---
 ---
 
+## 🚗 [US Accidents – Cleaned & ML/DL-Ready](https://www.kaggle.com/datasets/bornaetminan/us-accidents-cleaned-and-ml-ready)
+Cleaned and consolidated version of the US Accidents dataset, covering millions of traffic accident records across the United States from 2016 to 2023.  
+Includes **clean data for traffic safety analysis** and **ML/DL-ready datasets** for accident severity classification, with engineered features and structured numerical inputs.
+- Approximate number of lines: 13,091,800
+
+---
+
 ## ✈️ [Twitter US Airline Sentiment (Clean & ML-Ready)](https://www.kaggle.com/datasets/bornaetminan/twitter-us-airline-sentiment-clean-and-ml-ready)
 Cleaned version of airline-related tweets labeled with sentiment (negative, neutral, positive).  
 Includes a **clean dataset for analysis** and an **ML-ready version with numeric labels and text features**.
