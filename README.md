@@ -9,6 +9,13 @@ Includes **clean data for traffic safety analysis** and **ML/DL-ready datasets**
 
 ---
 
+## 🏘️ [U.S. County Social Health Factors – ACS 2017–2021](https://www.kaggle.com/datasets/bornaetminan/u-s-county-social-health-factors-acs-201721)
+Cleaned and consolidated county-level dataset of non-medical social and economic factors across the United States, based on CDC and ACS 2017–2021 estimates.  
+Includes **clean data for public health and socioeconomic analysis** and **ML/DL-ready features** for statistical analysis, clustering, and predictive modeling.
+- Approximate number of lines: 31,435
+
+---
+
 ## ✈️ [Twitter US Airline Sentiment (Clean & ML-Ready)](https://www.kaggle.com/datasets/bornaetminan/twitter-us-airline-sentiment-clean-and-ml-ready)
 Cleaned version of airline-related tweets labeled with sentiment (negative, neutral, positive).  
 Includes a **clean dataset for analysis** and an **ML-ready version with numeric labels and text features**.
