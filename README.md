@@ -16,6 +16,13 @@ Includes **clean data for public health and socioeconomic analysis** and **ML/DL
 
 ---
 
+## 💀 [Cook County Medical Examiner Cases of USA](https://www.kaggle.com/datasets/bornaetminan/cook-county-medical-examiner-cases/data)
+Cleaned Cook County Medical Examiner case records with direct identifiers and precise location fields removed, covering the source archive beginning in 2014.
+Includes a 135-feature ML/DL-ready dataset, feature dictionary, target encoding, and model-based feature importance resources.
+- Approximate number of lines: 199,660
+
+---
+
 ## ✈️ [Twitter US Airline Sentiment (Clean & ML-Ready)](https://www.kaggle.com/datasets/bornaetminan/twitter-us-airline-sentiment-clean-and-ml-ready)
 Cleaned version of airline-related tweets labeled with sentiment (negative, neutral, positive).  
 Includes a **clean dataset for analysis** and an **ML-ready version with numeric labels and text features**.
