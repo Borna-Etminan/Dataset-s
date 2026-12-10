@@ -16,6 +16,13 @@ Includes **clean data for public health and socioeconomic analysis** and **ML/DL
 
 ---
 
+## 🦺 [Los Angeles Crime Incidents (2020–2024)](https://www.kaggle.com/datasets/bornaetminan/los-angeles-crime-incidents-20202024)
+Cleaned and consolidated Los Angeles crime incident records from LAPD, covering the 2020–2024 legacy reporting period.
+Includes a cleaned dataset and an ML/DL-ready version with engineered temporal and geographic features for crime classification, pattern analysis, and model benchmarking.
+- Approximate number of lines: 2,009,800
+
+---
+
 ## 💀 [Cook County Medical Examiner Cases of USA](https://www.kaggle.com/datasets/bornaetminan/cook-county-medical-examiner-cases/data)
 Cleaned Cook County Medical Examiner case records with direct identifiers and precise location fields removed, covering the source archive beginning in 2014.
 Includes a 135-feature ML/DL-ready dataset, feature dictionary, target encoding, and model-based feature importance resources.
