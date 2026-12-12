@@ -30,6 +30,13 @@ Includes a 135-feature ML/DL-ready dataset, feature dictionary, target encoding,
 
 ---
 
+## ⚡ [Washington Electric Vehicle Population](https://www.kaggle.com/datasets/bornaetminan/washington-electric-vehicle-population)
+Cleaned and consolidated electric vehicle population records from the Washington State Department of Licensing (DOL), including vehicle characteristics, electric range, and geographic attributes.
+Includes a cleaned dataset and an ML/DL-ready version with engineered features and BEV/PHEV classification labels for vehicle analysis, geographic exploration, and model benchmarking.
+- Approximate number of lines: 608,520
+
+---
+
 ## ✈️ [Twitter US Airline Sentiment (Clean & ML-Ready)](https://www.kaggle.com/datasets/bornaetminan/twitter-us-airline-sentiment-clean-and-ml-ready)
 Cleaned version of airline-related tweets labeled with sentiment (negative, neutral, positive).  
 Includes a **clean dataset for analysis** and an **ML-ready version with numeric labels and text features**.
