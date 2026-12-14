@@ -23,6 +23,14 @@ Includes a cleaned dataset and an ML/DL-ready version with engineered temporal a
 
 ---
 
+
+## 🍽 [Los Angeles Food Inspections (2015–2018)](https://www.kaggle.com/datasets/bornaetminan/los-angeles-food-inspections-20152018)
+Cleaned and consolidated restaurant and market health inspection records for facilities in the City of Los Angeles, California, covering July 2015–July 2018.
+Includes a cleaned dataset and an ML/DL-ready version with engineered temporal, business-category, and risk features for inspection-grade classification, food-safety analysis, and model benchmarking.
+- Approximate number of lines: 135,150
+
+---
+
 ## 💀 [Cook County Medical Examiner Cases of USA](https://www.kaggle.com/datasets/bornaetminan/cook-county-medical-examiner-cases/data)
 Cleaned Cook County Medical Examiner case records with direct identifiers and precise location fields removed, covering the source archive beginning in 2014.
 Includes a 135-feature ML/DL-ready dataset, feature dictionary, target encoding, and model-based feature importance resources.
