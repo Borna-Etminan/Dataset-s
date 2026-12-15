@@ -24,6 +24,13 @@ Includes a cleaned dataset and an ML/DL-ready version with engineered temporal a
 ---
 
 
+## 🎓 [NYC Graduation Outcomes (2000–2019)](https://www.kaggle.com/datasets/bornaetminan/nyc-graduation-outcomes-20002019)
+Cleaned and consolidated New York City high-school graduation outcome records covering cohort years 2000–2019, including graduation rates, diploma types, enrollment, and dropout statistics across schools, boroughs, districts, and student groups.
+Includes a cleaned dataset and an ML/DL-ready version with engineered categorical features and chronological partitions for graduation-rate regression, educational performance analysis, and model benchmarking.
+- Approximate number of lines: 560,320
+
+---
+
 ## 🍽 [Los Angeles Food Inspections (2015–2018)](https://www.kaggle.com/datasets/bornaetminan/los-angeles-food-inspections-20152018)
 Cleaned and consolidated restaurant and market health inspection records for facilities in the City of Los Angeles, California, covering July 2015–July 2018.
 Includes a cleaned dataset and an ML/DL-ready version with engineered temporal, business-category, and risk features for inspection-grade classification, food-safety analysis, and model benchmarking.
