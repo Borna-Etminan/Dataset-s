@@ -23,7 +23,7 @@ Includes a cleaned dataset and an ML/DL-ready version with engineered temporal a
 
 ---
 
-## 🏙️ [EPA Smart Location & Walkability (2021)](https://chatgpt.com)
+## 🏙️ [EPA Smart Location & Walkability (2021)](https://www.kaggle.com/datasets/bornaetminan/epa-smart-location-and-walkability-2021)
 A quality-controlled release of EPA Smart Location Database v3 with corrected block-group keys, explicit handling of transit sentinel values, and 220,740 Census Block Group records.
 Includes cleaned and ML/DL-ready CSVs with 142 engineered predictors, walkability targets, state-grouped partitions, and an explainable regression workflow.
 - Approximate number of lines: 662,226‬
