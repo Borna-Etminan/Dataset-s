@@ -9,6 +9,13 @@ Includes **clean data for traffic safety analysis** and **ML/DL-ready datasets**
 
 ---
 
+## 🚕 [Chicago Taxi Trips: Cleaned & ML-Ready](https://www.kaggle.com/datasets/bornaetminan/chicago-taxies)
+A quality-controlled release of the City of Chicago's Taxi Trips (2024–) data, preserving the original CSV and providing a standardized dataset for transportation analytics.
+Includes an ML/DL-ready table with engineered geographic and temporal features, trip-duration targets, chronological partitions, and an explainable regression workflow.
+- Approximate number of lines: 2,247,621
+
+---
+
 ## 🏘️ [U.S. County Social Health Factors – ACS 2017–2021](https://www.kaggle.com/datasets/bornaetminan/u-s-county-social-health-factors-acs-201721)
 Cleaned and consolidated county-level dataset of non-medical social and economic factors across the United States, based on CDC and ACS 2017–2021 estimates.  
 Includes **clean data for public health and socioeconomic analysis** and **ML/DL-ready features** for statistical analysis, clustering, and predictive modeling.
